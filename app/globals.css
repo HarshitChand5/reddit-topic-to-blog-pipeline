@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 50% 1.5%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 50% 3%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 50% 2%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 171 77% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 30% 10%;
+    --secondary-foreground: 171 77% 40%;
+
+    --muted: 220 30% 12%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 171 77% 40%;
+    --accent-foreground: 220 50% 1.5%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 30% 15%;
+    --input: 220 30% 15%;
+    --ring: 171 77% 40%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(20, 184, 166, 0.3);
+  }
+
+  .glass {
+    background: rgba(20, 184, 166, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(20, 184, 166, 0.1);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #fff 0%, #14b8a6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .bg-space {
+    background: radial-gradient(circle at top right, rgba(20, 184, 166, 0.12), transparent 50%),
+      radial-gradient(circle at bottom left, rgba(20, 184, 166, 0.12), transparent 50%),
+      hsl(220, 50%, 1.5%);
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 20px rgba(20, 184, 166, 0.3);
+  }
+
+  .glow-cyan-sm {
+    box-shadow: 0 0 10px rgba(20, 184, 166, 0.2);
+  }
+
+  .border-glow {
+    border: 1px solid rgba(20, 184, 166, 0.3);
+    box-shadow: 0 0 10px rgba(20, 184, 166, 0.1);
+  }
+
+  select option {
+    background-color: #020617;
+    color: #f8fafc;
+  }
+}
