@@ -8,8 +8,7 @@
 
 # next.js
 /.next/
-/out- [x] Prepare project for pushing (gitignore, commit)
-- [/] Push to GitHub
+/out/
 *.pem
 
 # debug
@@ -21,6 +20,7 @@ yarn-error.log*
 .env*.local
 .env
 env.example
+
 # vercel
 .vercel
 
